@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://tool/validate.gd" id="1_validate"]
+
+[node name="Validate" type="Node"]
+script = ExtResource("1_validate")
