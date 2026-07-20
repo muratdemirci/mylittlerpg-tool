@@ -1,0 +1,16 @@
+# Godot 4 editor cache / imports
+.godot/
+/android/
+
+# Shared game source — Windows directory junctions into the private game
+# project (../mylittlerpg). These point OUTSIDE this repository at a project
+# that is not published here. Never commit them: doing so would republish the
+# game's source through the tool. See README ("the source is shared, not copied").
+/scripts/
+/resources/
+/scenes/
+
+# OS / editor cruft
+Thumbs.db
+.DS_Store
+*.tmp
